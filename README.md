@@ -33,8 +33,8 @@
 | Integration | Install / Link | Purpose |
 | --- | --- | --- |
 | **MCP Server (Node / `npx`)** | `npx -y bullmodel-mcp` · [npm](https://www.npmjs.com/package/bullmodel-mcp) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=bullmodel) | Read-only live pricing, `$1` budget simulator &amp; setup generator inside Claude Code / Cursor / Cline |
-| **MCP Server (Python / `uvx`)** | `uvx --from git+https://github.com/BullModel/bullmodel-mcp-py bullmodel-mcp` · [Repo](https://github.com/BullModel/bullmodel-mcp-py) | Zero-dependency Python MCP server supporting OpenAI SDK, Anthropic SDK, LiteLLM &amp; LangChain |
-| **n8n Community Node** | `n8n-nodes-bullmodel` · [Repo](https://github.com/BullModel/n8n-nodes-bullmodel) | Native n8n chat completion, model listing &amp; live pricing/speed lookup (`usableAsTool: true`) |
+| **MCP Server (Python / `uvx`)** | `uvx bullmodel-mcp` · [Repo](https://github.com/BullModel/bullmodel-mcp-py) | Zero-dependency Python MCP server supporting OpenAI SDK, Anthropic SDK, LiteLLM &amp; LangChain |
+| **n8n Community Node** | `n8n-nodes-bullmodel` · [npm](https://www.npmjs.com/package/n8n-nodes-bullmodel) · [Repo](https://github.com/BullModel/n8n-nodes-bullmodel) | Native n8n chat completion, model listing &amp; live pricing/speed lookup (`usableAsTool: true`) |
 | **VS Code / Cursor / Windsurf Extension** | [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=BullModel.bullmodel-gateway) · [OpenVSX](https://open-vsx.org/extension/BullModel/bullmodel-gateway) · [Repo](https://github.com/BullModel/bullmodel-vscode) | Sidebar 1-click setup for Cline, Roo Code, Claude Code &amp; Codex CLI |
 | **Agent Skills (`SKILL.md`)** | `npx skills add BullModel/bullmodel-skills` · [Repo](https://github.com/BullModel/bullmodel-skills) | Reusable rate lookup &amp; endpoint routing skills |
 
