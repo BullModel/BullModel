@@ -37,6 +37,8 @@
 | **n8n Community Node** | `n8n-nodes-bullmodel` · [npm](https://www.npmjs.com/package/n8n-nodes-bullmodel) · [Repo](https://github.com/BullModel/n8n-nodes-bullmodel) | Native n8n chat completion, model listing &amp; live pricing/speed lookup (`usableAsTool: true`) |
 | **VS Code / Cursor / Windsurf Extension** | [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=BullModel.bullmodel-gateway) · [OpenVSX](https://open-vsx.org/extension/BullModel/bullmodel-gateway) · [Repo](https://github.com/BullModel/bullmodel-vscode) | Sidebar 1-click setup for Cline, Roo Code, Claude Code &amp; Codex CLI |
 | **Agent Skills (`SKILL.md`)** | `npx skills add BullModel/bullmodel-skills` · [Repo](https://github.com/BullModel/bullmodel-skills) | Reusable rate lookup &amp; endpoint routing skills |
+| **Hugging Face Pricing Space** | [ai-model-pricing](https://huggingface.co/spaces/bullmodel/ai-model-pricing) | Interactive 220+ model calculator &amp; live speed inspector |
+| **Hugging Face Dataset** | [llm-pricing-and-speed](https://huggingface.co/datasets/bullmodel/llm-pricing-and-speed) | Open Parquet/JSONL dataset of live pricing, cache &amp; TPS telemetry |
 
 ---
 
@@ -47,6 +49,9 @@
 - **Claude Code Setup (`ANTHROPIC_BASE_URL`)**: [www.bullmodel.com/guides/claude-code-api/](https://www.bullmodel.com/guides/claude-code-api/)
 - **DeepSeek API Setup &amp; Rates**: [www.bullmodel.com/guides/deepseek-api/](https://www.bullmodel.com/guides/deepseek-api/)
 - **Coding Agents &amp; MCP Guide**: [www.bullmodel.com/guides/coding-agents-mcp/](https://www.bullmodel.com/guides/coding-agents-mcp/)
+- **Agent Bill Breakdown &amp; Prefix Cache Math (ZH)**: [guides/claude-code-codex-cache-cost-breakdown.md](guides/claude-code-codex-cache-cost-breakdown.md)
+- **Zero-Key MCP &amp; Multi-Model Workflow Guide (ZH)**: [guides/mcp-multi-model-routing-workflow.md](guides/mcp-multi-model-routing-workflow.md)
+- **2026 Coding Agent Cost &amp; Cache Benchmarks (EN)**: [guides/llm-api-cost-prompt-caching-benchmark-2026.md](guides/llm-api-cost-prompt-caching-benchmark-2026.md)
 
 ---
 
